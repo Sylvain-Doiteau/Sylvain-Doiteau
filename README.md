@@ -1,9 +1,9 @@
 ## Hi there 👋
 
 ✨ **Fullstack Developer**  
-👯 I’m looking to collaborate with a company  
+💻 Creating clean and friendly code
 🌱 I’m currently learning **Java**  
-💬 Ask me about my **resume**  
+💬 Let's talk together
 ⚡ Fun fact : I worked as **tech support**, **network administrator**, and now **fullstack developer**  
 
 ---
@@ -20,13 +20,3 @@
 
 ---
 
-### 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=TonPseudoGithub&show_icons=true&theme=tokyonight)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=TonPseudoGithub&theme=tokyonight)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TonPseudoGithub&layout=compact&theme=tokyonight)
-
----
-
-### 🚀 Quote of the Day
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House
