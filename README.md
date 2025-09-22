@@ -1,16 +1,10 @@
 ## Hi there 👋
 
 ✨ **Fullstack Developer**  
-💻 Creating clean and friendly code
+💻 Creating clean and friendly code  
 🌱 I’m currently learning **Java**  
-💬 Let's talk together
+💬 Ask me about anything  
 ⚡ Fun fact : I worked as **tech support**, **network administrator**, and now **fullstack developer**  
-
----
-
-### 🌐 Portfolio & Socials
-- 🌍 [Portfolio](https://sylvain-dev.framer.ai)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/sylvain-dev-web)  
 
 ---
 
@@ -20,3 +14,6 @@
 
 ---
 
+### 🌐 Portfolio & Socials
+- 🌍 [Portfolio](https://sylvain-dev.framer.ai)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/sylvain-dev-web)  
