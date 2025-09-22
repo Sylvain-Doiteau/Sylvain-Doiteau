@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**Sylvain-Doiteau/Sylvain-Doiteau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✨ Fullstack developer
+👯 I’m looking to collaborate with a company
+🌱 I’m currently learning Java
+💬 Ask me about my resume
+⚡ Fun fact : I worked as tech support, network administrator, and now fullstack developer
 
-Here are some ideas to get you started:
+Portfolio: 
+https://sylvain-dev.framer.ai
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Linkedin :
+www.linkedin.com/in/sylvain-dev-web
+
+💻 Tech Stack:
+HTML5 CSS3 JavaScript React Typescript NextJS Postgres NodeJS Insomnia GitHub Git ESLint Photoshop Illustrator
